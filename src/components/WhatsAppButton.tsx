@@ -1,12 +1,9 @@
-import { PHONE_RAW } from "@/lib/whatsapp";
+import { WA } from "@/lib/whatsapp";
 
 export function WhatsAppButton() {
-  const href = `https://api.whatsapp.com/send?phone=${PHONE_RAW}&text=${encodeURIComponent(
-    "Hallo, ik wil graag meer weten over ADAB MOVES.",
-  )}`;
   return (
     <a
-      href={href}
+      href={WA.generic}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Stuur ons een WhatsApp-bericht"
